@@ -3,7 +3,7 @@
 ## Friday evening
 1. Intro to Functional Programming - Brenton Annan
 2. MVC - Gregory McIntyre
-3. 
+3. Enum.reduce - Paul Fioravanti
 
 ## Saturday lunch
 1. Plugs + Phoenix Intro - Josh Price
