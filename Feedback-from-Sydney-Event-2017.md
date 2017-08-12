@@ -5,20 +5,20 @@ Total 20<br/>
 
 ## Participants
 
-78% of participants have previous experience programming of that 85% program as part of their job.
-56% of participants found the curriculum too difficult.
-67% of participants felt that there was not an adequate amount of exercises to work on
-100% of participants felt that they received enough guidance through out the event.
-89% of participants found the mentors to be approachable and friendly.
-78% of participants felt that the mentors were able to clearly communicate technical concepts in a way that they could understand them.
-78% of participants found the talks engaging.
+78% of participants have previous experience programming of that 85% program as part of their job.<br/>
+56% of participants found the curriculum too difficult.<br/>
+67% of participants felt that there was not an adequate amount of exercises to work on.<br/>
+100% of participants felt that they received enough guidance through out the event.<br/>
+89% of participants found the mentors to be approachable and friendly.<br/>
+78% of participants felt that the mentors were able to clearly communicate technical concepts in a way that they could understand them.<br/>
+78% of participants found the talks engaging.<br/>
 66% felt that the talks were targeted at the correct technical level.
 
 ## Mentors
-63% of mentors felt that they knew what was expected of them over the weekend
-79% of mentors felt that the event was adequately organised
-84% of mentors felt that they were appreciated
-78% of mentors said that they would mentors at another Elixir Girls event
+63% of mentors felt that they knew what was expected of them over the weekend.<br/>
+79% of mentors felt that the event was adequately organised.<br/>
+84% of mentors felt that they were appreciated.<br/>
+78% of mentors said that they would mentors at another Elixir Girls event.
 
 ## Catering 
 78% of attendees rated the food as excellent 
