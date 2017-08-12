@@ -32,6 +32,7 @@ Total 20
 6. We will communicate further in advance with mentors around what is expected of them on the day so that they feel more prepared.
 7. We will look into ways we can improve the benefits of mentorship at ELixir Girls so that mentors feel appreciated.
 9. We will create targets to work towards so we can measure the definition of a successful event and we will continue to work in an agile way towards improving our events.
+10. I won't attempt to do everything myself and will engage more with our awesome community to help run better events.
 
 ## Additional comments
 
