@@ -1,7 +1,7 @@
 ## Responses
-Total 20
-55% mentors
-45% participants
+Total 20</br>
+55% mentors</br>
+45% participants</br>
 
 ## Participants
 
